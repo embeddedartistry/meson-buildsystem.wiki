@@ -10,7 +10,7 @@ Global compiler arguments are set with the following command. As an example you 
 add_global_arguments('-DFOO=bar', language : 'c')
 ```
 
-This makes Meson add the define to all C compilations. Usually you would use this setting for flags for global settings. Note that for setting the C/C++ language standard (the -std=c99 argument in GCC), you would probably want to use a default option of the project() function. For details see the reference manual.
+This makes Meson add the define to all C compilations. Usually you would use this setting for flags for global settings. Note that for setting the C/C++ language standard (the -std=c99 argument in GCC), you would probably want to use a default option of the project() function. For details see the [reference manual](http://mesonbuild.com/Reference-manual.html).
 
 Global arguments have certain limitations. They all have to be defined before any build targets are specified. This ensures that the global flags are the same for every single source file built in the entire project with one exception. Compilation tests that are run as part of your project configuration do not use these flags. The reason for that is that you may need to run a test compile with and without a given flag to determine your build setup. For this reason tests do not use these global arguments.
 
@@ -25,7 +25,7 @@ executable('prog', 'prog.cc', cpp_args : '-DCPPTHING')
 ```
 
 Here we create a C++ executable with an extra argument that is used during compilation but not for linking.
-You can find the parameter name for other languages in the reference tables.
+You can find the parameter name for other languages in the [reference tables](http://mesonbuild.com/Reference-tables.html).
 
 Specifying extra linker arguments is done in the same way:
 
